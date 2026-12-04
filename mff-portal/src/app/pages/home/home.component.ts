@@ -123,14 +123,11 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
     }
   ];
 
-  public mediaItems = [
-    { image: 'assets/home/carrossel-1.jpg', alt: 'Imagem 1 do Carrossel' },
-    { image: 'assets/home/carrossel-2.jpg', alt: 'Imagem 2 do Carrossel' },
-    { image: 'assets/home/carrossel-3.jpg', alt: 'Imagem 3 do Carrossel' },
-    { image: 'assets/home/carrossel-4.jpg', alt: 'Imagem 4 do Carrossel' },
-    { image: 'assets/home/carrossel-5.jpg', alt: 'Imagem 5 do Carrossel' },
-    { image: 'assets/home/carrossel-6.jpg', alt: 'Imagem 6 do Carrossel' }
-  ];
+  // Atualize a quantidade ao adicionar novas fotos numeradas em assets/home.
+  public mediaItems = Array.from({ length: 14 }, (_, index) => ({
+    image: `assets/home/carrossel-${index + 1}.jpg`,
+    alt: `Imagem ${index + 1} do Carrossel`
+  }));
 
   public slideConfig = {
     slidesToShow: 1,
