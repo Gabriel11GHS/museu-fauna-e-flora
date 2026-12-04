@@ -30,7 +30,7 @@ export class PhotographyContestComponent implements OnInit, OnDestroy {
   @ViewChild('panelTitle') private panelTitle?: ElementRef<HTMLHeadingElement>;
 
   // Preencha estes campos quando os endereços e o período forem definidos.
-  protected readonly editalUrl = 'https://drive.google.com/file/d/1h39fbxRG2mJc_XmYQ6M0KEWxjflIuOI_/view?usp=sharing';
+  protected readonly editalUrl = 'https://drive.google.com/file/d/1ErCP5Ni6lF6JaAssqWKXp892JpDoq_yb/view?usp=drive_link';
   protected readonly formularioUrl = 'https://forms.gle/ZYxgvgKLJ4fzVrLTA';
   protected readonly periodoInscricoes = 'Até 08 de dezembro';
 
